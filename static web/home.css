@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Patrick+Hand+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Indie+Flower&family=Patrick+Hand+SC&display=swap');
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #27272c;
+  color: #e1c4ff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  justify-content: center;
+  align-items: top;
+  height: 100vh;
+  
+}
+
+.hero {
+  text-align: center;
+  padding: 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.diamond {
+  width: 70px;
+  height: 70px;
+  background-color: #222;
+  transform: rotate(45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.diamond span {
+  transform: rotate(-49deg);
+  margin-bottom:20 ;
+  font-weight: bold;
+  color: #bf30e0;
+  font-family: 'Comic Relief', sans-serif';
+}
+
+.text h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+  color: #d6aaff;
+}
+
+.text .tagline {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #ca3fa0;
+  margin-top: -5px;
+}
+.container {
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  font-family: "Comic Relief"; 
+  color: #fff; 
+  font-size: 24px;
+  font-family:cascadia code ;
+  text-shadow: 
+        0 0 5px gold,
+        0 0 10px gold,
+        0 0 20px orange,
+        0 0 30px orange,
+        0 0 40px red;
+  
+      }
+
+
+.line {
+  flex-grow: 1; 
+  height: 2px; 
+  background: linear-gradient(to right, #df0cc3, #8a2be2, #df0faf); 
+  margin: 0 10px; 
+}
+
+.text {
+  white-space: nowrap; 
+}
+.box {
+  
+      margin: 0 auto;
+      border:5px solid;
+       font-family: "Comic Relief";
+       font-size: 2.5rem;
+  font-weight: bold;
+       font-size: 20px;
+      padding: 5px;
+      width: 800px;
+      text-align: center;
+     background-color: #111;
+     border-radius: 35px;
+     text-shadow: 
+        0 0 5px rgb(93, 100, 203),
+        0 0 10px rgb(12, 0, 244),
+        0 0 20px rgb(62, 0, 248),
+        0 0 30px rgb(3, 9, 174),
+        0 0 40px red;
+    }
+
+.card {
+
+  box-sizing: content-box;
+  width: 300px;
+  height: 400px;
+  text-align: center;
+  background: #000000;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  
+  border: 2px solid #0ff;
+  font-family: 'Patrick Hand SC';
+  position: relative;
+}
+.card::after {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #090707;
+  left: 0;
+  top: 0;
+  border-radius: 10px;
+}
+
+.card::before {
+  content: "";
+  background: linear-gradient(
+    45deg,
+    #FF0000, #FF7300, #FFFB00, #48FF00,
+    #00FFD5, #002BFF, #FF00C8, #FF0000
+  );
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 600%;
+  z-index: -1;
+  width: calc(100% + 4px);
+  height:  calc(100% + 4px);
+  filter: blur(8px);
+  animation: glowing 20s linear infinite;
+  transition: opacity .3s ease-in-out;
+  border-radius: 10px;
+  opacity: 0;
+}
+
+.card:hover{
+  transform: scale(1.10);
+  transition: ease-in-out;
+ 
+}
+
+.badge {
+  color: #ffff66;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  color: #0ff;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  
+  font-size: 0.95rem;
+  line-height: 1.5;
+
+}
+
+.card code {
+  color: #ff66c4;
+  background: #2a2a3d;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+@keyframes glowing {
+  0% {background-position: 0 0;}
+  50% {background-position: 400% 0;}
+  100% {background-position: 0 0;}
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card:active:after {
+  background: transparent;
+}
+
+.card:active {
+  color: #000;
+  font-weight: bold;
+}
+.overall{
+  display: flex;
+  gap: 25px;
+ margin-left: 30px;
+ 
+}
+.footer{
+  text-align: center;
+ margin-right: 500px;
+}

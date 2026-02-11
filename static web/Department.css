@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.first-header{
+    background-color: rgb(14, 98, 209);
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+#navigation{
+    font-family: "Roboto", sans-serif;
+    background-color: grey;
+    margin-top: 10px;
+    display: flex;
+    padding-left: 90px;
+}
+.place{
+    margin-left: 100px;
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    padding-left: 20px;
+}
+.place:hover{
+    color: black;
+}
+#main-header{
+    display: flex;
+    font-family: "Roboto", sans-serif;
+    margin: 10px;
+    margin-left: 20px;
+}
+#space{
+    display: block;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+#logo{
+    width: 500px;
+    height: 150px;
+}
+#side-logo{
+    width: 200px;
+    height: 150px;
+    margin-left: 100px;
+    
+}
+#main-img{
+    background-image: url("Undergraduate.jpg");
+    width: 100%;
+    height: 250px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 35px;
+    color: white;
+}
+#course-img{
+    background-image: url("course-img.webp");
+    width: 100%;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sub-box{
+    width: 80%;
+    height: 84%;
+    background-color: white;
+    border-radius: 10px;   
+}
+.icon-content:hover{
+    i{
+        padding-bottom: 10px;  
+    }
+}
+i{
+    font-size: 50px;
+    font-weight: 100;
+}
+.icon-content{
+    display: flex;
+    margin-left: 60px;
+    margin-top: 40px;
+    border-left: 2px dotted black;
+    border-bottom: 2px dotted black;
+    height: 100px;
+    align-items: end;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    cursor: pointer;
+}
+.icon-para{
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    padding-top: 20px;
+    padding-left: 10px;
+    color: grey;
+}
+.content-1{
+    display: flex;
+    margin-left: 20px;
+}
+.contactus{
+    background-color: grey;
+    font-family: "Roboto", sans-serif;
+    padding-top: 10px;
+    color: white;
+    text-align: center;
+}
+#map{
+    width: 200px;
+    height: 200px;
+    margin-right: 2px;
+}
+.foot-map{
+    display: flex;
+    justify-content: space-between;
+}
+#icons{
+    font-size: 30px;
+    letter-spacing: 10px;
+    margin-left: 50px;
+    padding-top: 20px;
+    
+}
+.call{
+    margin-top: 20px;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    margin-right: 20px;
+}
+#Mail{
+    display: flex;
+    gap: 20px;
+}
+.call p:hover{
+    cursor: pointer;
+}
