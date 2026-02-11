@@ -1,0 +1,281 @@
+<html>
+<head>
+    <title>first html</title>
+    <link rel="stylesheet"href="index.css";>
+    <style>
+        #main-img{
+                width: 100vw;
+      height: 100vh;
+        }
+        nav a:hover{
+            transform: scale(1.05);
+
+        }
+         .marquee-container {
+      background-color: #0029a3;
+      color: rgb(214, 239, 31);
+      padding: 15px 0;
+      font-size: 22px;
+      font-weight: bold;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    marquee {
+      font-family: 'Segoe UI', sans-serif;
+      letter-spacing: 1px;
+    }
+    marquee:hover{
+      color: #0029a3;
+      transform: scale(1.05);
+    }
+    .event-section {
+      padding: 50px 20px;
+      background-color: #ffffff;
+      background-image: url(PSG-CAS-1.jpg);
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+      backdrop-filter: blur(10px);
+    }
+
+    .event-section h2 {
+      background-color: #0029a3;
+      padding: 15px;
+      text-align: center;
+      color: white;
+      width: 100%;
+    }
+
+    .event-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .event-card {
+      background-color: #e2dbdb;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .event-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 40px rgb(58, 108, 224);
+      border: 2px solid rgb(226, 12, 226);
+    }
+
+    .event-image img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .event-content {
+      padding: 20px;
+    }
+
+    .event-date {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 8px;
+    }
+
+    .event-title {
+      font-size: 22px;
+      color: #0029a3;
+      margin-bottom: 12px;
+    }
+
+    .event-description {
+      font-size: 15px;
+      color: #333;
+      
+    }
+
+    .event-link {
+      display: inline-block;
+      margin-top: 15px;
+      color: #d9d3d3;
+      background-color: #0029a3;
+      padding: 10px 15px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background-color 0.3s ease;
+    }
+
+    .event-link:hover {
+      background-color: #001f6b;
+    }
+    </style>
+</head>
+    <body>
+        
+    <div class="pic">
+     <img src="logo.png" width="90px" height="90px">
+     <h1 id="psg">🎓 PSG COLLEGE OF ARTS AND SCIENCE</h1>
+    
+    </div>
+
+    <nav>
+   <div class="container"> 
+      <a href="first.html">HOME</a> 
+      <a href="about .html">ABOUT US</a> 
+      <a href="depart.html">DEPARTMENT</a>  
+      <a href="gallary.html">GALLERY</a> 
+      <a href="login.html">STUDENT LOGIN</a> 
+      <a href="contact us.html">CONTACT US</a> 
+   </div>
+</nav>
+   <div class="marquee-container">
+  <marquee behavior="scroll" direction="left" scrollamount="6">
+    🎓 <a href="apply one.html" style="color: gold; text-decoration: none;" target="_blank">
+      Admission Open For B.Sc Courses – Apply Now!
+    </a> 📚
+    &nbsp;&nbsp;&nbsp;
+    🎓 <a href="apply one.html" style="color: gold; text-decoration: none;" target="_blank">
+      Admission Open For BCA - Bachelor of Computer Application – Apply Now!📚
+    </a> 
+  </marquee>
+</div>
+
+<img id="main-img"src="PSG-CAS-1.jpg">
+
+
+<section class="event-section">
+    <h2 style="font-size: 50px;"><u>Events</u></h2>
+    <div class="event-container">
+
+      <div class="event-card">
+        <div class="event-image">
+          <img src="loki.jpg">
+        </div>
+        <div class="event-content">
+          <div class="event-date">July 26th</div>
+          <div class="event-title">College Alumni</div>
+          <div class="event-description">
+            Lokesh Kanagaraj, the film director, was a guest at PSG College of Arts and Science (PSGCAS). He attended an event related to the promotion of his film "Michael" at the college's GRD Auditorium. The event included a team promotion for the movie. Additionally, there are mentions of Lokesh Kanagaraj at PSGCAS in relation to other events and interactions with students. 
+          </div>
+          <a href="https://www.google.com/search?q=psgcas+events+lokesh+kanagaraj&sca_esv=f1b244d4c3767c15&biw=1536&bih=730&sxsrf=AE3TifOGGfcwL4XxmbRii1XjBMo53hNZlw%3A1751991302752&ei=BkRtaIXZLbHF4-EP89XD-Qs&ved=0ahUKEwiF9P-Z1K2OAxWx4jgGHfPqML8Q4dUDCBA&uact=5&oq=psgcas+events+lokesh+kanagaraj&gs_lp=Egxnd3Mtd2l6LXNlcnAiHnBzZ2NhcyBldmVudHMgbG9rZXNoIGthbmFnYXJhajIIEAAYsAMY7wUyCBAAGLADGO8FMggQABiwAxjvBUjhDlCDBVjCCnABeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgGgAgSYAwCIBgGQBgOSBwExoAcAsgcAuAcAwgcDMi0xyAcD&sclient=gws-wiz-serp" class="event-link">View Details</a>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-image">
+          <img src="ina.jpg">
+        </div>
+        <div class="event-content">
+          <div class="event-date">July 17, 2025</div>
+          <div class="event-title">INAUGURATION 2025</div>
+          <div class="event-description">
+           MANAVAR MANRAM (SF) Tech Team Recruitment 2025-26 
+
+We are looking for volunteers interested in MMSF INAUGURATION Volunteers' list  to join the MANAVAR MANRAM (SF) Tech Team for this academic year.
+If you have the skills and interest to contribute to college events and social media content, please fill out the form below: We look forward to having enthusiastic contributors on board.
+          </div>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXAVxTbXjVpP95iW-UFHlEST7hloVxddg_AZmzl48Ymy9mGQ/viewform?usp=sharing&ouid=107246235707151680644" class="event-link">Register Now</a>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-image">
+          <img src="heart.jpg">
+        </div>
+        <div class="event-content">
+          <div class="event-date">September 29, 2024</div>
+          <div class="event-title">Heart Day Celebration</div>
+          <div class="event-description">
+         PSG College of Arts and Science (PSGCAS) in Coimbatore celebrates World Heart Day annually with a focus on promoting heart health through various activities. In 2024, the celebration included a heart-shaped formation created by students, a marathon, and events emphasizing the six pillars of heart health
+          </div>
+          <a href="https://www.google.com/search?q=heart+day+celebration+in+psgcas&oq=heart+day+celebration+in+psgcas&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRiPAjIHCAQQIRiPAjIHCAUQIRiPAtIBCjExMzU5ajBqMTWoAgiwAgHxBSE7v8WzLFgy&sourceid=chrome&ie=UTF-8" class="event-link">Learn More</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+   <header>
+    <h1>2024 - 2025 Placement Offers</h1>
+
+  </header>
+
+  <section class="placement-section">
+    <h2 style="text-align:center; margin-bottom: 20px;">Recent Placement Highlights</h2>
+    <table class="placement-table">
+      <thead>
+        <tr>
+          <th>Student Name</th>
+          <th>Company</th>
+          <th>Role</th>
+          <th>Package (LPA)</th>
+          <th>Date of Offer</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>SADHANA</td>
+          <td>TCS</td>
+          <td>Software Engineer</td>
+          <td>4.0</td>
+          <td>March 10, 2025</td>
+        </tr>
+        <tr>
+          <td>HARI</td>
+          <td>Infosys</td>
+          <td>System Engineer</td>
+          <td>3.6</td>
+          <td>March 12, 2025</td>
+        </tr>
+        <tr>
+          <td>GOKUL RAM</td>
+          <td>Zoho</td>
+          <td>Full Stack Developer</td>
+          <td>6.5</td>
+          <td>April 5, 2025</td>
+        </tr>
+        <tr>
+          <td>NANCY</td>
+          <td>HCL</td>
+          <td>Technical Analyst</td>
+          <td>3.8</td>
+          <td>April 20, 2025</td>
+        </tr>
+        <tr>
+          <td>SRIKANTH</td>
+          <td>Deloitte</td>
+          <td>Business Analyst</td>
+          <td>7.2</td>
+          <td>May 2, 2025</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+
+ <section class="admission-section">
+      <div class="admission-content">
+        <div class="admission-text">
+          <h2>For Admission</h2>
+          <p class="contact">+91 9597847175<br />PSGCollege@gmail.com</p>
+          <p class="description">
+            PSG College of Arts and Science (PSGCAS) offers a comprehensive
+            admission process for its diverse undergraduate and postgraduate
+            programs. For most UG courses, admission is purely merit-based,
+            considering marks obtained in the HSC examination. Similarly, PG
+            admissions primarily rely on undergraduate results. Though specific
+            programs like MCA and M.Sc. (Mathematics and Data Science) conduct
+            an entrance examination. The application process for the 2025
+            academic session begins on March 1, 2025, and is exclusively online
+            through the college portal. Prospective students are advised to
+            visit the admission section for detailed eligibility criteria,
+            important dates, and specific course requirements, as counseling
+            sessions are conducted based on published rank lists.
+          </p>
+        </div>
+      </div>
+    </section>
+</body>
+</html>

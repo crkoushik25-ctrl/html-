@@ -1,0 +1,201 @@
+<html>
+  <head><title>Gallery</title></head>
+  
+    <body>
+        <style>
+          
+ .pic{
+    justify-content: center;
+   text-align: center;
+    color: rgb(3, 3, 5);
+    padding: 10px;
+    font-family: castellar;
+    }
+  nav a:hover{
+    transform: scale(1.05);
+    color: black;
+}
+*{
+    margin:0%;
+    padding: 0%;
+}
+    
+            body{
+                background-image:url("back 1.jpg");
+                background-repeat: no-repeat;
+                background-size: 100% 100%;
+                background-blend-mode: lighten;
+                backdrop-filter:blur(15px)
+        
+            }
+    h1{
+        text-align: center;
+        font-size: 45px;
+        font-family:castellar;
+        color: rgb(11, 14, 14);
+        
+   }
+   .pic{
+    display: flex;
+    justify-content: center;
+    
+  
+}
+   nav{
+    text-align: center;
+    width: 100%;
+     float: right;
+     background: #ec56287c;
+     padding:15px 0px;
+}
+nav a {
+     color: #fff;
+     text-decoration:none;
+     text-decoration-style: solid;
+     font-size: 20px;
+     border-right: 1px solid #ffc3c3;
+     padding:2px 20px;
+}
+ .gallery-header {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #0029a3;
+      color: white;
+    }
+
+    .gallery-header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      width: 300px;
+      height: 250px;
+      border-radius: 10px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      background-color: white;
+      position: relative;
+      box-shadow: 0 0 100px grey;
+      
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .gallery-item:hover{
+     
+      box-shadow: 0 0 40px rgb(226, 12, 226);
+      border: 2px solid rgb(226, 12, 226);
+    }
+
+    .gallery-item:hover img {
+     transform: scale(1.6);
+
+
+    }
+
+    .caption {
+      padding: 12px;
+      text-align: center;
+      color: #333;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .gallery-header h1{
+      color: #eaecf3;
+    }
+      footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #0029a3;
+      color: white;
+      margin-top: 50px;
+    }
+
+
+  </style>
+
+ <div class="pic">
+     <img src="logo.png" width="90px" height="90px">
+     <h1 id="psg">🎓 PSG COLLEGE OF ARTS AND SCIENCE</h1>
+    
+    </div>
+
+  <nav>
+   <div class="container"> 
+     <a href="first.html">HOME</a> 
+      <a href="about .html">ABOUT US</a> 
+      <a href="depart.html">DEPARTMENT</a>  
+      <a href="gallary.html">GALLERY</a> 
+      <a href="login.html">STUDENT LOGIN</a> 
+      <a href="contact us.html">CONTACT US</a> 
+   </div>
+</nav>
+
+
+  <div class="gallery-header">
+    <h1>College Photo Gallery</h1>
+    <p>Explore moments from our campus life and events</p>
+  </div>
+
+  <div class="gallery-container">
+
+    <div class="gallery-item">
+      <img src="Pongal.jpg">
+      <div class="caption">Pongal Celebartion 2025</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="lib.jfif">
+      <div class="caption">Libary</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="kk.jfif">
+      <div class="caption">Auditorium</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="Graduation-Dec-2024-scaled.jpg">
+      <div class="caption">Graduation-Dec-2024</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="Pathivugal-March-20253-scaled.jpg">
+      <div class="caption">Pathivugal</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="World-Music-Day-21.06.2024-scaled.jpg">
+      <div class="caption">World-Music-Day</div>
+    </div>
+    <div class="gallery-item">
+      <img src="Induction program 25.jpg" >
+      <div class="caption">Induction program</div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="e block.jfif">
+      <div class="caption">E Block</div>
+    </div>
+
+  </div>
+    <footer>
+    &copy; 2025 PSG College of Arts and Science. All rights reserved.
+  </footer>
+</body>
+</html>

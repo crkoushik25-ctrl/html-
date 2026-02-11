@@ -1,0 +1,176 @@
+.pic{
+    display: flex;
+    justify-content: center;
+}
+  
+
+*{
+    margin:0;
+    padding: 0;
+}
+    
+#psg{
+   text-align: center;
+    justify-content: center;
+    color: rgb(2, 1, 2);
+    padding: 10px;
+    font-family: castellar;
+  }
+marquee{
+    background-color: rgba(76, 215, 233, 0.438);
+    border: 2px solid;
+    text-align: center;
+    font-family: ;
+
+}
+footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #0029a3;
+      color: white;
+      margin-top: 50px;
+    }
+nav{
+    text-align: center;
+    width: 100%;
+     float: right;
+     background: #0c0b0a7c;
+     padding:15px 0px;
+}
+nav a {
+     color: #fff;
+    transform: scale3d(1.05);
+    font-size: 20px;
+      text-decoration:none;
+     text-decoration-style: solid;
+     border-right: 1px solid #ffc3c3;
+     padding:2px 20px;
+     transition: all 0.3s ease;
+}
+nav a:hover{
+    transform: scale(1.05);
+    color: rgb(213, 82, 82);
+}
+.box{
+   
+    width: 400px;
+    height: 350px;
+    margin-top: 15px;
+    background-color: rgba(112, 227, 227, 0.486);
+    margin-left: 85px;
+    display: flex;
+    justify-content: space-between;
+    font-family: berlin sans FB;
+    margin-top: 10px;
+    border-radius: 20px;
+
+}
+
+.box-img{
+    padding-left: 30px; height: 300px;
+}
+#main-box{
+    display: flex;
+    text-align: center;
+}
+#SMALL-BOX{
+    display: flex;
+}
+.admission-section {
+  background-color: #0029a3;
+  color: white;
+  bottom: 0;
+  left: 0;
+  width: 99%;
+  background-color: #0029a3;
+  color: white;
+  padding: 20px 30px;
+  margin-top: 10px;
+  
+}
+
+.admission-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: auto;
+    gap: 30px;
+}
+.admission-text {
+  flex: 1.5;
+}
+
+.admission-text h2 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.contact {
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.7;
+}
+#whole-box{
+  margin-left: 200px;
+}
+#whole-box h1{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  color: aqua;
+   text-shadow: 0 0 5px rgb(195, 80, 57), 
+                 0 0 10px rgb(15, 53, 222), 
+                 0 0 15px rgb(92, 210, 249);
+                 font-size: 50px;
+                 margin-right: 450px;
+  
+}
+.placement-section {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .placement-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .placement-table th, .placement-table td {
+      padding: 15px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+
+    .placement-table th {
+      background-color: #0029a3;
+      color: white;
+    }
+
+    .placement-table tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    .placement-table tr:hover {
+      background-color: #e0f7fa;
+    }
+    header {
+      background-color: #0029a3;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      margin-bottom: 5px;
+      font-size: 36px;
+    }
+

@@ -1,0 +1,102 @@
+<html>
+<head>
+  <title>Apply for College Course</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f3;
+      margin: 0;
+      padding: 0;
+      background-image: url("PSG-CAS-1.jpg");
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+    }
+
+    .apply-container {
+      max-width: 500px;
+      background-color: #fff;
+      margin: 50px auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #0029a3;
+    }
+
+    label {
+      display: block;
+      margin-top: 20px;
+      color: #333;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background-color: #0029a3;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+      background-color: #001b6b;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 200px;
+      font-size: 15px;
+      color: #000000;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="apply-container">
+    <h2>Apply for a College Course</h2>
+    <form action="#" method="POST">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="course">Select Course:</label>
+      <select id="course" name="course" required>
+        <option value="">-- Choose a Course --</option>
+        <option value="bsc">B.Sc - information Technology</option>
+        <option value="bca">BCA - Bachelor of Computer Applications</option>
+        <option value="bcom">B.Com - Commerce</option>
+        <option value="ba">BA - Arts</option>
+        <option value="mba">MBA - Business Administration</option>
+      </select>
+      <label for="email">Contact Number:</label>
+      <input type="number" name required>
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+
+  <div class="footer">
+    &copy; 2025 PSG College Of Arts and Science. All rights reserved.
+  </div>
+
+</body>
+</html>
